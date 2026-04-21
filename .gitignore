@@ -1,0 +1,6 @@
+venv/
+uploads/
+seizou-zumen-search-d585547d9875.json
+next-app/node_modules/
+next-app/.next/
+.DS_Store
